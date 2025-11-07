@@ -16,12 +16,12 @@ We learned about the differences between level senstive and edge sensitive circu
 ## Lab Questions
 
 ### What is different between edge and level sensitive circuits?
-    Level sensitive circuits, like the d-latch, store input continuously as long as the enable signal is high. Edge sensitive circuits store the input value at the exact moment the enable signal transfrers from low -> high. 
+Level sensitive circuits, like the d-latch, store input continuously as long as the enable signal is high. Edge sensitive circuits store the input value at the exact moment the enable signal transfrers from low -> high. 
 
 ### Why is it important to declare initial state?
-    Boards have no way of knowing the initial state of memory elements. We declare initiate state so that our flip-flops start in predictable places.
+Boards have no way of knowing the initial state of memory elements. We declare initiate state so that our flip-flops start in predictable places.
 
 ### What do edge sensitive circuits let us build?
-    Counters, state machines and actual computer memory
+Counters, state machines and actual computer memory
 
 # edge-sensitive-cirtuits-lab
